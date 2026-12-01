@@ -3,7 +3,7 @@
 
 ### About Me
 
-👩‍🎓 **PhD Candidate in Machine Learning** | Bielefeld University, Germany.  
+👩‍🎓 **PhD in Machine Learning** | Bielefeld University, Germany.  
 
 🛠 **Research Focus:** Graph Neural Networks, Operational Research, and Federated Learning.  
 
